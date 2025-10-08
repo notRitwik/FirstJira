@@ -1,0 +1,12 @@
+<h2>Add Booking</h2>
+<form (ngSubmit)="submit()">
+  <input [(ngModel)]="booking.cargoId" name="cargoId" type="number" placeholder="Cargo ID" required>
+  <br><br>
+  <input [(ngModel)]="booking.flightId" name="flightId" type="number" placeholder="Flight ID" required>
+  <br><br>
+  <input [(ngModel)]="booking.bookingDate" name="bookingDate" placeholder="Booking Date" required>
+  <br><br>
+  <input [(ngModel)]="booking.status" name="status" placeholder="Status" required>
+  <br><br>
+  <button type="submit">Add</button>
+</form> 

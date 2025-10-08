@@ -1,0 +1,26 @@
+<h2>Booking List</h2>
+<table border="1" style="width:100%; border-collapse: collapse;">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Cargo ID</th>
+      <th>Flight ID</th>
+      <th>Booking Date</th>
+      <th>Status</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let booking of bookings">
+      <td>{{ booking.bookingId }}</td>
+      <td>{{ booking.cargoId }}</td>
+      <td>{{ booking.flightId }}</td>
+      <td>{{ booking.bookingDate }}</td>
+      <td>{{ booking.status }}</td>
+      <td>
+       
+        <button (click)="delete(booking.bookingId)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

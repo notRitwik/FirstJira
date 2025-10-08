@@ -1,0 +1,26 @@
+<h2>Cargo List</h2>
+<table border="1" style="width:100%; border-collapse: collapse;">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Description</th>
+      <th>Weight</th>
+      <th>Sender</th>
+      <th>Receiver</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let cargo of cargos">
+      <td>{{ cargo.cargoId }}</td>
+      <td>{{ cargo.description }}</td>
+      <td>{{ cargo.weight }}</td>
+      <td>{{ cargo.sender }}</td>
+      <td>{{ cargo.receiver }}</td>
+      <td>
+        
+        <button (click)="delete(cargo.cargoId)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

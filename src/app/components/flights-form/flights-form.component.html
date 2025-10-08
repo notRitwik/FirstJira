@@ -1,0 +1,25 @@
+<h2>Add Flight</h2>
+<form (ngSubmit)="submit()">
+  <label>Flight ID:</label>
+  <input [(ngModel)]="flight.flightId" name="flightId" type="number" required>
+  <br>
+  <br>
+  <label>Origin:</label>
+  <input [(ngModel)]="flight.origin" name="origin" required>
+  <br>
+  <br>
+  <label>Destination:</label>
+  <input [(ngModel)]="flight.destination" name="destination" required>
+  <br>
+  <br>
+  <label>Departure Time:</label>
+  <input [(ngModel)]="flight.departureTime" name="departureTime" required>
+  <br>
+  <br>
+  <label>Arrival Time:</label>
+  <input [(ngModel)]="flight.arrivalTime" name="arrivalTime" required>
+  <br>
+  <br>
+  <button type="submit">Add Flight</button>
+  <br><br>
+</form>
